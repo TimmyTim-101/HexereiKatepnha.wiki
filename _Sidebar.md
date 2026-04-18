@@ -1,1 +1,1 @@
-###[主页](https://github.com/TimmyTim-101/HexereiKatepnha/wiki#%E4%B8%BB%E9%A1%B5)
+### [主页](https://github.com/TimmyTim-101/HexereiKatepnha/wiki#%E4%B8%BB%E9%A1%B5)
