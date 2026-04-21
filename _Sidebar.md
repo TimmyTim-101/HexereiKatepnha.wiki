@@ -1,1 +1,19 @@
 ### [主页](https://github.com/TimmyTim-101/HexereiKatepnha/wiki#%E4%B8%BB%E9%A1%B5)
+#### [背包](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E8%83%8C%E5%8C%85)
+1. 角色
+1. 武器
+1. 圣遗物
+1. 材料
+#### [计算器](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E8%AE%A1%E7%AE%97%E5%99%A8)
+1. 自动扫描
+1. 规划设置
+1. 体力规划
+1. 全拉满
+1. 圣遗物潜力
+1. 圣遗物配装
+#### [数据库](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93)
+1. 角色
+1. 武器
+1. 圣遗物
+1. 材料
+1. 秘境 & 魔物
