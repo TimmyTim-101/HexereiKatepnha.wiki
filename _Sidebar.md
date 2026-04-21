@@ -17,3 +17,4 @@
 1. [圣遗物](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93-%E2%80%90-%E5%9C%A3%E9%81%97%E7%89%A9)
 1. [材料](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E2%80%90-%E6%9D%90%E6%96%99)
 1. [秘境 & 魔物](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93-%E2%80%90-%E7%A7%98%E5%A2%83-&-%E9%AD%94%E7%89%A9)
+#### [设置](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E8%AE%BE%E7%BD%AE)
