@@ -36,6 +36,7 @@
     1. [圣遗物](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93-%E2%80%90-%E5%9C%A3%E9%81%97%E7%89%A9)
     1. [材料](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E2%80%90-%E6%9D%90%E6%96%99)
     1. [秘境 & 魔物](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93-%E2%80%90-%E7%A7%98%E5%A2%83-&-%E9%AD%94%E7%89%A9)
+1. [设置](https://github.com/TimmyTim-101/HexereiKatepnha/wiki/%E8%AE%BE%E7%BD%AE)
 ### 关于账号管理模块
 本项目支持多账号功能，但由于架构设置，在切换/删除账号时会使程序重启。项目默认存在一个“默认账号”。所有账号数据均存储于本地，目前没有联网功能，数据相对安全。以下为功能说明：
 1. 重命名：在后面的输入框输入想要给当前账号重命名的名称后，点击重命名按钮后，当前账户名则完成指定名称的重命名。注意若重命名的名称与现有账号名称冲突或存在非法字符时，重命名动作不会成功。
